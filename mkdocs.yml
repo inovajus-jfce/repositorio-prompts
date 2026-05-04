@@ -1,0 +1,139 @@
+site_name: Repositório de Prompts Jurídicos da JFCE
+site_description: >-
+  Plataforma colaborativa de prompts validados para uso de inteligência
+  artificial generativa no trabalho judicial e administrativo.
+  INOVAJUS — Justiça Federal no Ceará — Eixo III.
+site_author: INOVAJUS — Eixo III — Justiça Federal no Ceará
+site_url: https://inovajus-jfce.github.io/repositorio-prompts/
+
+repo_url: https://github.com/inovajus-jfce/repositorio-prompts
+repo_name: inovajus-jfce/repositorio-prompts
+edit_uri: edit/main/docs/
+
+copyright: >-
+  © 2026 — Justiça Federal no Ceará — INOVAJUS — Eixo III.
+  Conteúdo aberto para uso e adaptação no Poder Judiciário brasileiro,
+  com citação de origem.
+
+theme:
+  name: material
+  language: pt-BR
+  font:
+    text: Source Sans 3
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Mudar para tema escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Mudar para tema claro
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+    admonition:
+      note: material/information-outline
+      warning: material/alert-outline
+      danger: material/alert-octagon
+      info: material/information-outline
+
+extra_css:
+  - assets/extra.css
+
+plugins:
+  - search:
+      lang: pt
+  - tags
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      use_pygments: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.smartsymbols
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - abbr
+  - toc:
+      permalink: true
+      permalink_title: Link permanente para esta seção
+
+extra:
+  social:
+    - icon: fontawesome/solid/scale-balanced
+      link: https://www.jfce.jus.br
+      name: Justiça Federal no Ceará
+    - icon: fontawesome/brands/github
+      link: https://github.com/inovajus-jfce/repositorio-prompts
+      name: Código-fonte do Repositório
+  generator: false
+
+nav:
+  - Início: index.md
+  - Sobre o Repositório:
+      - Apresentação: sobre/apresentacao.md
+      - Política Editorial: sobre/politica-editorial.md
+      - Taxonomia: sobre/taxonomia.md
+      - Como submeter: sobre/como-submeter.md
+      - Conformidade normativa: sobre/conformidade.md
+      - Histórico: sobre/historico.md
+  - Por matéria:
+      - Visão geral: por-materia/index.md
+      - Previdenciário: por-materia/previdenciario.md
+      - Tributário: por-materia/tributario.md
+      - Administrativo: por-materia/administrativo.md
+      - Cível federal: por-materia/civel.md
+      - Criminal federal: por-materia/criminal.md
+      - Ambiental: por-materia/ambiental.md
+      - Saúde: por-materia/saude.md
+      - Gestão: por-materia/gestao.md
+      - Geral / Transversal: por-materia/geral.md
+  - Por função:
+      - Visão geral: por-funcao/index.md
+      - Resumo / Síntese: por-funcao/resumo.md
+      - Extração de dados: por-funcao/extracao.md
+      - Classificação / Triagem: por-funcao/classificacao.md
+      - Minuta de texto judicial: por-funcao/minuta.md
+      - Comunicação administrativa: por-funcao/oficio.md
+      - Pesquisa / Análise: por-funcao/pesquisa.md
+      - Revisão / Verificação: por-funcao/revisao.md
+      - Conversão de formato: por-funcao/conversao.md
+      - Apoio didático: por-funcao/didatica.md
+  - Acervo completo:
+      - Listagem geral: acervo/index.md
+  - Métricas: metricas.md
