@@ -32,7 +32,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
-CATALOGO = ROOT.parent / "catalogo-inicial-20-prompts-v1.md"
+# O catalogo vive ao lado do script — assim o repo no GitHub e auto-suficiente
+# (a copia institucional, fonte da verdade, fica no workspace-mae do Eixo III).
+CATALOGO = ROOT / "scripts" / "catalogo-inicial.md"
+if not CATALOGO.exists():
+    # Fallback para execucao a partir do workspace-mae (uso local do coordenador)
+    CATALOGO = ROOT.parent / "catalogo-inicial-20-prompts-v1.md"
 
 MATERIAS = {
     "MAT.PREV": ("previdenciario", "Previdenciário"),
