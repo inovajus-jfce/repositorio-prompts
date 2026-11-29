@@ -48,7 +48,6 @@ Todo o Repositório é construído em atenção a:
 - **Resolução CNJ nº 615/2025** — governança de IA no Poder Judiciário
 - **Lei nº 13.709/2018** — LGPD
 - **OKRs JFCE — KR 2.5.4** — repositório institucional de prompts
-- **JCP/PNUD — Eixo 2** — Inovação e Tecnologia
 
 ## Quem coordena
 
